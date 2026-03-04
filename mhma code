@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MHMA Hope Foundation</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fff;
+    color: #333;
+}
+
+header {
+    background: #c2185b;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+}
+
+button {
+    background: white;
+    color: #c2185b;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #f8f8f8;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #c2185b;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #fafafa;
+    padding: 25px;
+    flex: 1 1 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    text-align: center;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+a {
+    color: #c2185b;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MHMA Hope Foundation 🎗️</h1>
+    <p>
+        A nonprofit organization fighting for cancer awareness in Pakistan and Baltimore.
+        We focus on education, early detection, and community support because awareness saves lives.
+    </p>
+    <button onclick="window.location.href='https://www.gofundme.com/'">
+        Support Us on GoFundMe
+    </button>
+</header>
+
+<section>
+    <h2>Our Cause</h2>
+    <p style="text-align:center;">
+        MHMA Hope Foundation is dedicated to spreading cancer awareness,
+        reducing stigma, and encouraging early screenings. We believe no one
+        should face cancer alone. Through community efforts and fundraising,
+        we work to bring hope, education, and support to families in need.
+    </p>
+</section>
+
+<section>
+    <h2>What We Do</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🎗️ Cancer Awareness</h3>
+            <p>Hosting educational outreach events in Baltimore and supporting awareness efforts in Pakistan.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛍️ Fundraiser Vending</h3>
+            <p>We vendor at community fundraisers and events to raise money and spread awareness.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧥 Hoodie Baskets</h3>
+            <p>Creating and selling hoodie baskets to raise funds for cancer awareness initiatives.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Connect With Us</h2>
+    <p style="text-align:center;">
+        Follow us on Instagram:
+        <br><br>
+        <a href="https://instagram.com/mhmahopefoundation" target="_blank">
+            @mhmahopefoundation
+        </a>
+        <br><br>
+        Join us in spreading hope and making a difference.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 MHMA Hope Foundation</p>
+    <p>Serving Pakistan 🇵🇰 & Baltimore 🇺🇸</p>
+</footer>
+
+</body>
+</html>
